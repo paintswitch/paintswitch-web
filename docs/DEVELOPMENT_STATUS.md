@@ -2,6 +2,14 @@
 
 Last repository inspection: 2026-12-01
 
+## Quote form added to guide pages (D-081) — 2026-12-01
+
+`QuoteRequestSection` (`src/components/quote-request-section.tsx`) renders the homepage quote section, copy unchanged, after the article on the 15 guide pages and at the end of `/guides`. `LegalPage` takes an optional `afterContent` slot; Privacy and Terms are unaffected. A test asserts the section on every guide page and its absence on Privacy and Terms.
+
+**Verified locally.** Tests (83 pass), lint, type check, and the production build. Against the built site, three guide routes each returned one form and one `id="quote"` section with a single `h1`; `/privacy` and `/terms` returned no form.
+
+**Not verified.** Visual layout in a browser at any width, keyboard and screen-reader behavior of the new section on guide pages, and a live submission from a guide page. Not deployed until the pull request is merged.
+
 ## Search campaign published paused; Google Ads quote conversion request verified (D-080) — 2026-12-01
 
 No application code changed. The website already sent the Google Ads `Quote request form` conversion under D-075 and D-078.
