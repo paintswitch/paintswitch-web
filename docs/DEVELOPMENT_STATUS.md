@@ -1,6 +1,17 @@
 # PaintSwitch development status
 
-Last repository inspection: 2026-11-21
+Last repository inspection: 2026-12-01
+
+## Search campaign published paused; Google Ads quote conversion request verified (D-080) — 2026-12-01
+
+No application code changed. The website already sent the Google Ads `Quote request form` conversion under D-075 and D-078.
+
+**Verified on Production, 2026-12-01 about 9:30 PM Eastern.** One labeled test quote request was submitted through the form on `https://paintswitch.com/` in the owner's signed-in browser (name `TEST Google Ads conversion check`, the business phone and `hello@paintswitch.com`, ZIP `22314`, Interior, Email preference, a description marked test-only). `POST /api/leads` returned HTTP 200 and the page showed "Your request was sent. A PaintSwitch team member will review the details and follow up." After that response the browser sent a request to `https://www.googleadservices.com/pagead/conversion/18587255883/` (HTTP 200), a `generate_lead` event for `AW-18587255883` to `https://www.google.com/ccm/collect` (HTTP 200), and a GA4 `generate_lead` event for `G-LEKK2Q0XJ0` (HTTP 204). The Google requests carried `npa=1`. This closes the "not yet verified" note in the D-078 section below to this extent: the conversion request is sent after an accepted quote request.
+
+**Not verified.** That Google Ads records a conversion. The visit did not come from an ad click, so no conversion should be attributed, and the `Quote request form` action showed `Misconfigured` in Google Ads earlier the same evening; its status was not rechecked after the test. That the test lead and its notification email arrived in GoHighLevel; the owner should check and delete the lead. The browser also sent a request to `googleads.g.doubleclick.net/pagead/viewthroughconversion/18587255883/` (HTTP 200) and one to `www.google.com/pagead/1p-conversion/18587255883/` that was still pending when read. GA4 also sent an automatic `form_start` event carrying the form's destination path and the first field's id, name, and type, with no field values. Whether those requests stay inside the D-075 boundary ("only the event name is sent") was not assessed and is the owner's call.
+
+**Google Ads account.** The campaign `Search - Interior Painting - Alexandria 15mi` was published and paused with 0 impressions. Its settings, the applied negative keyword list, the campaign-level location group, and the open items are recorded in D-080. The quote-form conversion goal `Submit lead form` is the campaign's goal. The leftover draft noted on 2026-11-20 is still listed under `Drafts in progress`.
+
 
 ## Production quote form outage found; lead-state database replaced — 2026-11-21
 
