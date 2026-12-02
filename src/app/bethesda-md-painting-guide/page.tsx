@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { bethesdaPaintingGuide, buildGuideJsonLd } from "@/lib/guide-pages";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 
 export const metadata: Metadata = {
   title: bethesdaPaintingGuide.title,
@@ -19,6 +20,7 @@ export default function BethesdaPaintingGuidePage() {
       effectiveDate={bethesdaPaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(bethesdaPaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>From rural crossroads to streetcar suburb</h2>

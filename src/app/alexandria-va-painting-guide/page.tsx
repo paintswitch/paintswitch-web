@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 import { alexandriaPaintingGuide, buildGuideJsonLd } from "@/lib/guide-pages";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function AlexandriaPaintingGuidePage() {
       effectiveDate={alexandriaPaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(alexandriaPaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>Older homes bring older materials</h2>

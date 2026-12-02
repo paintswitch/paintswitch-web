@@ -785,3 +785,21 @@ test("ad conversion measurement stays inside the D-075 boundary", () => {
   assert.match(nextConfig, /https:\/\/www\.googletagmanager\.com/u);
   assert.match(nextConfig, /"frame-src 'none'"/u);
 });
+
+test("guide pages end with the shared quote request section; Privacy and Terms do not (D-081)", () => {
+  const quoteSection = source("src/components/quote-request-section.tsx");
+  assert.match(quoteSection, /<QuoteRequestForm \/>/u);
+  assert.match(quoteSection, /Tell us about your painting project\./u);
+  assert.match(quoteSection, /Submitting this form does not confirm service availability, pricing, scheduling, or booking\./u);
+  assert.match(legalPage, /\{afterContent\}\n\s*<\/main>/u);
+
+  for (const guide of [...guidePages, ...cityGuidePages]) {
+    const page = source(`src/app/${guide.slug}/page.tsx`);
+    assert.match(page, /afterContent=\{<QuoteRequestSection \/>\}/u, `${guide.slug} is missing the quote section`);
+  }
+  assert.match(guidesHubPage, /<QuoteRequestSection \/>\n\s*<\/main>/u);
+
+  for (const legalRoute of ["privacy", "terms"]) {
+    assert.doesNotMatch(source(`src/app/${legalRoute}/page.tsx`), /QuoteRequestSection|afterContent/u);
+  }
+});

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 import { buildGuideJsonLd, chevyChaseVillagePaintingGuide } from "@/lib/guide-pages";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function ChevyChaseVillagePaintingGuidePage() {
       effectiveDate={chevyChaseVillagePaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(chevyChaseVillagePaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>A streetcar suburb built before 1900</h2>

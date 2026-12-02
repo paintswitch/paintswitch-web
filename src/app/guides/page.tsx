@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 import { SectionHeading } from "@/components/section-heading";
 import { cityGuidePages, guidePages } from "@/lib/guide-pages";
 
@@ -82,6 +83,7 @@ export default function GuidesPage() {
             </ul>
           </div>
         </section>
+        <QuoteRequestSection />
       </main>
       <Footer />
     </>

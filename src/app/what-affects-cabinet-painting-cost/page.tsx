@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 import { buildGuideJsonLd, cabinetCostGuide } from "@/lib/guide-pages";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function CabinetCostGuidePage() {
       effectiveDate={cabinetCostGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(cabinetCostGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>Door and drawer count</h2>
