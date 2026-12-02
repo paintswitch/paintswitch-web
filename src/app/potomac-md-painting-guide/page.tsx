@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 import { buildGuideJsonLd, potomacPaintingGuide } from "@/lib/guide-pages";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function PotomacPaintingGuidePage() {
       effectiveDate={potomacPaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(potomacPaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>From farmland to wooded suburban lots</h2>

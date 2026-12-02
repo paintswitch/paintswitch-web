@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 import { buildGuideJsonLd, mcLeanPaintingGuide } from "@/lib/guide-pages";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export default function McLeanPaintingGuidePage() {
       effectiveDate={mcLeanPaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(mcLeanPaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>Estate lots and varied siding materials</h2>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { buildGuideJsonLd, greatFallsPaintingGuide } from "@/lib/guide-pages";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 
 export const metadata: Metadata = {
   title: greatFallsPaintingGuide.title,
@@ -19,6 +20,7 @@ export default function GreatFallsPaintingGuidePage() {
       effectiveDate={greatFallsPaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(greatFallsPaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>Colonial roots and Federal-style homes</h2>

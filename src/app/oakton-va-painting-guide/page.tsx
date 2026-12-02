@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { buildGuideJsonLd, oaktonPaintingGuide } from "@/lib/guide-pages";
 import { LegalPage } from "@/components/legal-page";
+import { QuoteRequestSection } from "@/components/quote-request-section";
 
 export const metadata: Metadata = {
   title: oaktonPaintingGuide.title,
@@ -19,6 +20,7 @@ export default function OaktonPaintingGuidePage() {
       effectiveDate={oaktonPaintingGuide.publishedDateDisplay}
       eyebrowLabel="Published"
       jsonLd={buildGuideJsonLd(oaktonPaintingGuide)}
+      afterContent={<QuoteRequestSection />}
     >
       <section>
         <h2>From Flint Hill to a named community</h2>
