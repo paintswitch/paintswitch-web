@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
           <li><strong>Microsoft 365</strong> supports the PaintSwitch business mailbox and internal notification delivery.</li>
           <li><strong>Google Analytics</strong> collects aggregated website traffic and usage data to help PaintSwitch understand how visitors use the site.</li>
           <li><strong>Google Ads</strong> measures whether a visit that began from a PaintSwitch advertisement led to a quote request or a tap on the PaintSwitch phone number.</li>
-          <li><strong>Microsoft Clarity</strong> records how visitors use the site, such as page views, clicks, and scrolling, as session recordings and heatmaps so PaintSwitch can improve the website. It uses cookies set by Microsoft, and Microsoft may use the information it collects for its own purposes, including advertising, as described in the Microsoft Privacy Statement. The Request a Quote form is masked in those recordings.</li>
+          <li><strong>Microsoft Clarity</strong> records how visitors use the site (clicks, scrolling, page views) so PaintSwitch can improve it. Microsoft sets cookies and may use this data for its own purposes, including advertising. The Request a Quote form is masked.</li>
         </ul>
         <p>These providers process information for PaintSwitch in connection with the services they provide.</p>
       </section>
