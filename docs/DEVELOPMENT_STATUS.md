@@ -1,6 +1,16 @@
 # PaintSwitch development status
 
-Last repository inspection: 2026-12-01
+Last repository inspection: 2026-12-02
+
+## Search campaign enabled (D-082); D-081 form deployed — 2026-12-02
+
+No application code changed.
+
+**Google Ads account, 2026-12-02 about 8:05 PM Eastern.** `Search - Interior Painting - Alexandria 15mi` was enabled on the owner's instruction and showed `Eligible (Learning)`; both ads showed `Eligible`. It was enabled outside its ad schedule, so no ad could show before 2026-12-03 at 8:00 AM Eastern. The `Quote request form` conversion action showed `Awaiting conversions`, which closes the `Misconfigured` note in the D-080 section below. The pay-per-lead campaign remains paused.
+
+**D-081 form.** Pull request #32 was merged on 2026-12-01 and the Vercel Production deploy succeeded, so the "Not deployed" note in the D-081 section below no longer applies. The section was checked in a desktop browser on `https://www.paintswitch.com/` guide pages.
+
+**Not verified.** That Google Ads records a conversion from a real ad click; none has happened yet. The D-081 section at phone width, and a live submission from a guide page. Whether the owner deleted the 2026-12-01 test lead in GoHighLevel.
 
 ## Quote form added to guide pages (D-081) — 2026-12-01
 

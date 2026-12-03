@@ -1,6 +1,6 @@
 # PaintSwitch canonical documentation
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 This directory is the permanent source of truth for PaintSwitch business, product, technical, and development decisions. Website copy and application behavior show what is implemented; they do not prove that a business decision was approved.
 
@@ -60,6 +60,7 @@ Only **Confirmed** items are approved for implementation. **Proposed** and **TBD
 23. Treat D-076 as the record of the first post-launch campaign settings: ads run Monday through Saturday, 8:00 AM to 5:30 PM Eastern, and `Locally Owned` is an approved callout. D-077 settles the years wording: the approved callout is `25+ Years Experience`, describing painting experience as stated on the homepage. Do not publish a years-in-business claim.
 24. Treat D-080 as the current Search-campaign authority: one Google Search campaign for interior painting, published and paused on 2026-12-01, with cabinet searches excluded and a campaign-level PaintSwitch-only location asset. It supersedes D-074's statement that a Search campaign is not approved. On 2026-12-01 the owner confirmed Maryland and DC advertising for this campaign and had its one response-time line removed. It does not approve any exact response-time promise or the assistant-written callouts and sitelinks attached to the campaign; the remaining items are **TBD** in D-080 and need the owner's answer before the campaign is enabled.
 25. Treat D-081 as approval to show the existing quote request form at the end of every guide page and the guides index, with the homepage section copy unchanged. It does not approve new copy, a different form, or a form on Privacy or Terms.
+26. Treat D-082 as the record that the D-080 Search campaign is enabled as of 2026-12-02 with its D-080 settings unchanged, and that the owner chose to keep the call asset and the `Call PaintSwitch Today` headline. The **TBD** items in D-080 are resolved. It does not approve image assets, a logo upload, a budget change, or re-enabling the pay-per-lead campaign.
 
 ## Update rules
 

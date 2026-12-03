@@ -806,6 +806,15 @@ Later on 2026-08-10, one fresh no-user-data synthetic conversation tested the li
   - **Consequences:** `src/components/quote-request-section.tsx` holds the section, with the heading, supporting line, and disclaimer copied unchanged from the homepage quote section; no new claim or copy was written. `src/components/legal-page.tsx` gains an optional `afterContent` slot that guide pages pass; Privacy and Terms do not pass it and show no form. Each guide page keeps its existing closing text link. A quote request sent from a guide page goes through the same `/api/leads` route and fires the same D-075/D-078 measurement events as the homepage form. The guide pages include a cabinet cost guide; D-080 keeps cabinet searches out of the Search campaign, but a visitor can still choose cabinet painting in the form, which is unchanged. **Not verified:** how the section looks in a browser at phone and desktop widths, and a live submission from a guide page. Both should be checked on the Vercel Preview before merging.
   - **Supersedes:** Nothing. Extends D-080.
 
+## D-082 — Search campaign enabled; phone number and call headline kept
+
+- **Date:** 2026-12-02
+- **Status:** Confirmed
+- **Decision:** In chat on 2026-12-02 the owner said to turn on `Search - Interior Painting - Alexandria 15mi`. The same day he said a quote-form lead matters more to him than a call, was offered the choice of removing the call asset and the `Call PaintSwitch Today` headline, and chose to leave both as they are. He also said the campaign runs without image assets for now.
+  - **Reason:** Every **TBD** item in D-080 was resolved on 2026-12-01 and the owner wants leads from paid search.
+  - **Consequences:** The campaign was enabled on 2026-12-02 at about 8:05 PM Eastern, outside its 8:00 AM to 6:00 PM schedule, so the first ads can show on 2026-12-03. Google Ads showed the campaign as `Eligible (Learning)` and both responsive search ads as `Eligible`. No setting, keyword, ad, or asset from D-080 was changed: $20.00 average daily budget, Maximize clicks with a $12.00 maximum cost-per-click limit, goals `Submit lead forms` and `Phone call leads`, call asset (571) 565-9491. Before enabling, the `Quote request form` conversion action was rechecked and showed `Awaiting conversions`, no longer `Misconfigured`. Google Ads rates the `Ad group 1` ad strength `Poor` and the `General Painters` ad `Excellent`; the owner has not been asked to change the first ad. The pay-per-lead campaign stays paused. No image asset or business logo is attached; a square logo version needs the owner's sign-off before it is uploaded.
+  - **Supersedes:** The paused state recorded in D-080. Does not change any other part of D-080 or D-001, D-075, D-077, D-078, D-081.
+
 ## Proposed decision candidates
 
 The following are not decisions. They remain **Proposed** and are tracked in `OPEN_QUESTIONS.md`:
