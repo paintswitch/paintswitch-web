@@ -2,6 +2,14 @@
 
 Last repository inspection: 2026-12-02
 
+## Post-launch audit of the Search campaign (D-083) — 2026-12-02
+
+No application code changed.
+
+**Google Ads account, 2026-12-02 about 8:30 PM to 8:45 PM Eastern.** A read-through of keywords, ads, assets, and settings found three enabled campaign-level assets that should not have been live: the `Reply Within 24 Hours` callout and the sitelinks `Exterior Painting` and `Cabinet Painting`. All three are now `Paused`. The `Ad group 1` ad has two new headlines and one new description, recorded in D-083. The campaign had 0 impressions throughout.
+
+**Not verified.** The address shown by the campaign-level location group; ad strength of the edited ad after Google's review; any real traffic, search terms, or conversions; the campaign's language setting; mobile page speed.
+
 ## Search campaign enabled (D-082); D-081 form deployed — 2026-12-02
 
 No application code changed.
