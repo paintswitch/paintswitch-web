@@ -62,6 +62,7 @@ Only **Confirmed** items are approved for implementation. **Proposed** and **TBD
 25. Treat D-081 as approval to show the existing quote request form at the end of every guide page and the guides index, with the homepage section copy unchanged. It does not approve new copy, a different form, or a form on Privacy or Terms.
 26. Treat D-082 as the record that the D-080 Search campaign is enabled as of 2026-12-02 with its D-080 settings unchanged, and that the owner chose to keep the call asset and the `Call PaintSwitch Today` headline. The **TBD** items in D-080 are resolved. It does not approve image assets, a logo upload, a budget change, or re-enabling the pay-per-lead campaign.
 27. Treat D-083 as the current record of the live Search campaign's assets: the `Reply Within 24 Hours` callout and the `Exterior Painting` and `Cabinet Painting` sitelinks are paused and must stay off unless the owner says otherwise, and the owner declined Spanish-language ads. It corrects D-080 and D-082 where they say the callout was removed.
+28. Treat D-084 as approval to run Microsoft Clarity project `zea0hw61uu` on the website with the quote form masked. It does not approve unmasking the form, any other session-recording or advertising tool, or a cookie banner.
 
 ## Update rules
 

@@ -24,13 +24,17 @@ const googleTagConnectSources = [
   "https://pagead2.googlesyndication.com",
 ];
 
+// D-084 (Microsoft Clarity): the hosts Microsoft lists for a site with a
+// Content-Security-Policy. Frames stay blocked.
+const claritySources = ["https://*.clarity.ms", "https://c.bing.com"];
+
 const contentSecurityPolicy = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ""} ${googleTagScriptSources.join(" ")}`,
+  `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ""} ${googleTagScriptSources.join(" ")} ${claritySources.join(" ")}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: ${googleTagImageSources.join(" ")}`,
+  `img-src 'self' data: blob: ${googleTagImageSources.join(" ")} ${claritySources.join(" ")}`,
   "font-src 'self'",
-  `connect-src 'self'${isDevelopment ? " ws: wss:" : ""} ${googleTagConnectSources.join(" ")}`,
+  `connect-src 'self'${isDevelopment ? " ws: wss:" : ""} ${googleTagConnectSources.join(" ")} ${claritySources.join(" ")}`,
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
