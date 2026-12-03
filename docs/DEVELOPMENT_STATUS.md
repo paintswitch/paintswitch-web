@@ -2,6 +2,14 @@
 
 Last repository inspection: 2026-12-02
 
+## Microsoft Clarity added (D-084) — 2026-12-02
+
+`src/app/layout.tsx` loads Microsoft Clarity project `zea0hw61uu`. `next.config.ts` admits `https://*.clarity.ms` and `https://c.bing.com`. The quote request form is marked `data-clarity-mask="true"`. The Privacy Policy lists Microsoft Clarity as a service provider, effective December 2, 2026.
+
+**Verified locally.** Tests (83 pass), lint, and the production build. The built site served the Clarity script once, the two hosts in the `script-src`, `img-src`, and `connect-src` directives, the mask attribute on the form, and the new policy line.
+
+**Not verified.** That Clarity records sessions in Production and that the form is masked in a recording. Not deployed until the pull request is merged.
+
 ## Post-launch audit of the Search campaign (D-083) — 2026-12-02
 
 No application code changed.

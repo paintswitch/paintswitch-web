@@ -176,7 +176,7 @@ test("defines distinct, dated PaintSwitch legal routes", () => {
   assert.equal((legalPage.match(/<h1\b/gu) ?? []).length, 1);
   assert.match(legalPage, /effectiveDate = "August 4, 2026"/u);
   assert.match(legalPage, /\{eyebrowLabel\} \{effectiveDate\}/u);
-  assert.match(privacyPage, /effectiveDate="November 20, 2026"/u);
+  assert.match(privacyPage, /effectiveDate="December 2, 2026"/u);
   assert.match(termsPage, /effectiveDate="August 9, 2026"/u);
   assert.match(legalPage, /<Footer \/>/u);
   assert.match(legalPage, /href="\/"/u);
@@ -193,7 +193,7 @@ test("privacy policy matches the approved beta data boundary", () => {
     assert.ok(privacyPage.includes(fieldDescription), `missing privacy field: ${fieldDescription}`);
   }
 
-  for (const provider of ["Vercel", "GoHighLevel/LeadConnector", "Upstash", "Microsoft 365", "Google Analytics", "Google Ads"]) {
+  for (const provider of ["Vercel", "GoHighLevel/LeadConnector", "Upstash", "Microsoft 365", "Google Analytics", "Google Ads", "Microsoft Clarity"]) {
     assert.ok(privacyPage.includes(provider), `missing provider disclosure: ${provider}`);
   }
 
@@ -784,6 +784,13 @@ test("ad conversion measurement stays inside the D-075 boundary", () => {
   // The security policy admits the Google tag but keeps frames blocked.
   assert.match(nextConfig, /https:\/\/www\.googletagmanager\.com/u);
   assert.match(nextConfig, /"frame-src 'none'"/u);
+
+  // D-084: Microsoft Clarity loads once, its hosts are admitted, and the quote
+  // form is masked in recordings.
+  assert.match(rootLayout, /const CLARITY_PROJECT_ID = "zea0hw61uu";/u);
+  assert.equal((rootLayout.match(/www\.clarity\.ms\/tag\//gu) ?? []).length, 1);
+  assert.match(nextConfig, /const claritySources = \["https:\/\/\*\.clarity\.ms", "https:\/\/c\.bing\.com"\];/u);
+  assert.match(quoteForm, /<form\s+data-clarity-mask="true"/u);
 });
 
 test("guide pages end with the shared quote request section; Privacy and Terms do not (D-081)", () => {

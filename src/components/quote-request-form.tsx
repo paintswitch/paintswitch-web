@@ -125,6 +125,7 @@ export function QuoteRequestForm() {
 
   return (
     <form
+      data-clarity-mask="true"
       className="border border-[#A99D91] bg-[#F5F1E8] p-6 text-left shadow-[10px_10px_0_rgba(37,50,49,0.16)] sm:p-8"
       action="/api/leads"
       method="post"
